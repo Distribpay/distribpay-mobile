@@ -1,0 +1,74 @@
+name: distribpay
+description: DistribPay MVP - Blocage et transfert programmé
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^2.5.1
+
+  # 🍎 Icônes iOS
+  cupertino_icons: ^1.0.6
+
+  # 🌐 Requêtes HTTP backend
+  http: ^1.2.1
+  http_parser: ^4.0.2
+
+  # 🔗 Partage / QR
+  share_plus: ^10.0.2
+  qr_flutter: ^4.1.0
+
+  # 🌍 Localisation
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # ==========================
+  # 🔐 AUTH / SÉCURITÉ
+  # ==========================
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+  crypto: ^3.0.3
+  vibration: ^1.8.4
+
+  # ==========================
+  # 🧠 STATE MANAGEMENT
+  # ==========================
+  provider: ^6.1.2
+
+  # ==========================
+  # 🖼️ FICHIERS / MEDIA
+  # ==========================
+  file_picker: ^8.1.2
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # ==========================
+  # 🔔 NOTIFICATIONS / LIENS
+  # ==========================
+  flutter_local_notifications: ^17.2.4
+  url_launcher: ^6.3.0
+
+  # ==========================
+  # 📷 SCAN
+  # ==========================
+  mobile_scanner: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/logo/
+    - assets/ads/
